@@ -1,0 +1,18 @@
+﻿# CODEOWNERS file for MAS repository
+# These owners will be automatically requested for review when someone opens a pull request
+
+# Default owners for everything in the repo
+* @Sun-of-Siberia
+
+# EIP specification
+/EIPS/ @Sun-of-Siberia
+
+# Contracts
+/contracts/ @Sun-of-Siberia
+
+# Documentation
+/docs/ @Sun-of-Siberia
+*.md @Sun-of-Siberia
+
+# GitHub configuration
+/.github/ @Sun-of-Siberia
