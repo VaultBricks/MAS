@@ -1,0 +1,68 @@
+﻿name: EIP Feedback
+description: Provide feedback on the MAS EIP specification
+title: "[EIP]: "
+labels: ["eip-draft"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for providing feedback on the Multi-Asset Standard EIP!
+        
+  - type: dropdown
+    id: section
+    attributes:
+      label: EIP Section
+      description: Which section of the EIP does this feedback relate to?
+      options:
+        - Abstract
+        - Motivation
+        - Specification
+        - Rationale
+        - Backwards Compatibility
+        - Security Considerations
+        - Reference Implementation
+        - Test Cases
+        - Other
+    validations:
+      required: true
+      
+  - type: dropdown
+    id: type
+    attributes:
+      label: Feedback Type
+      description: What type of feedback is this?
+      options:
+        - Clarification needed
+        - Suggestion for improvement
+        - Potential issue
+        - Breaking change proposal
+        - Editorial
+    validations:
+      required: true
+      
+  - type: textarea
+    id: feedback
+    attributes:
+      label: Feedback
+      description: Your detailed feedback
+      placeholder: Provide your feedback here...
+    validations:
+      required: true
+      
+  - type: textarea
+    id: rationale
+    attributes:
+      label: Rationale
+      description: Why is this feedback important?
+      placeholder: Explain the rationale...
+    validations:
+      required: false
+      
+  - type: textarea
+    id: alternative
+    attributes:
+      label: Proposed Alternative (if applicable)
+      description: If suggesting a change, what alternative do you propose?
+      placeholder: Describe your proposed alternative...
+    validations:
+      required: false
