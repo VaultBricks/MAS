@@ -127,7 +127,7 @@ contract VaultDashboard {
 
 Use this pattern for applications that need to deposit or withdraw assets.
 
-````solidity
+```solidity
 contract VaultManager {
     using SafeERC20 for IERC20;
 
@@ -147,8 +147,9 @@ contract VaultManager {
 
         // Approve vault to spend tokens
         IERC20(token).safeApprove(vaultAddress, amount);
-
-
+    }
+}
+```
 
 ### Pattern 3: Governance Token Integration
 
@@ -205,7 +206,7 @@ contract GovernanceIntegration {
         votingPower = IERC20(govToken).balanceOf(user);
     }
 }
-````
+```
 
 ### Pattern 4: Multi-Asset Portfolio Management
 

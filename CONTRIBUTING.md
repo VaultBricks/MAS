@@ -83,17 +83,17 @@ MAS follows the Ethereum EIP process:
 
 ### Local Setup
 
-\\\ash
+```bash
 git clone https://github.com/VaultBricks/MAS.git
 cd MAS
 npm install
-\\\
+```
 
 ### Running Tests
 
-\\\ash
+```bash
 npm test
-\\\
+```
 
 ## Specification Guidelines
 
@@ -127,7 +127,7 @@ When contributing code:
 ## Questions?
 
 - **General Questions**: [GitHub Discussions](https://github.com/VaultBricks/MAS/discussions)
-- **Security Issues**: security@vaultbricks.io
+- **Security Issues**: team@vaultbricks.io
 - **Other**: support@vaultbricks.io
 
 ## License
