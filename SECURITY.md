@@ -15,7 +15,7 @@ Please report it responsibly:
 
 1. **DO NOT** open a public issue
 2. Use GitHub Security Advisories: https://github.com/VaultBricks/MAS/security/advisories/new
-3. Or email: security@vaultbricks.io
+3. Or email: team@vaultbricks.io
 
 ### What to Include
 
